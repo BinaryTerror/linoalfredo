@@ -1,4 +1,4 @@
-# Portfólio — Lino Alfredo Nhabombe
+# Portfólio ~ Lino Alfredo Nhabombe
 
 Website estático em português, sem dependências de execução. O conteúdo foi organizado a partir da apresentação e do CV fornecidos. A linguagem visual usa azul-escuro, verde-água, navegação lateral e composição inspirada na referência de Brittany Chiang.
 
